@@ -1,0 +1,31 @@
+{
+ "game": "vandal-hearts-usa",
+ "format": 2,
+ "language": "es",
+ "name": "es",
+ "author": "",
+ "version": "",
+ "notes": "",
+ "contains": [
+  "strings"
+ ],
+ "mixed_case": true,
+ "item_names_1byte": true,
+ "backgrounds": [],
+ "tables_edited": {
+  "gCharacterNames": 25,
+  "gItemNamesSjis": 100,
+  "gSpellNames": 50,
+  "gStringTable": 81,
+  "gSpellDescriptions": 70,
+  "gItemDescriptions": 89,
+  "gItemDescriptions2": 59,
+  "gUnitTypeNames": 85,
+  "gItemNames": 128,
+  "gClassAdvancementNames": 17,
+  "terrainText": 3
+ },
+ "dialogue_files": 150,
+ "dialogue_lines": 7648,
+ "font_glyphs": 6
+}
